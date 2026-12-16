@@ -134,6 +134,7 @@
 | [3731-find-missing-elements](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/3875-construct-uniform-parity-array-i) |
@@ -193,6 +194,7 @@
 | [3665-twisted-mirror-path-count](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/3700-number-of-zigzag-arrays-ii/) | Hard |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/3946-maximum-number-of-items-from-sale-i) |
