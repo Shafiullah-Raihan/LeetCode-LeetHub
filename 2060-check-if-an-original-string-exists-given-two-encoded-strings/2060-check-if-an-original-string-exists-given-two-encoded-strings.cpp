@@ -7,8 +7,7 @@ public:
         memset(f, -1, sizeof(f));
         int m = s1.size(), n = s2.size();
 
-        function<bool(int, int, int, int)> dfs = [&](int i, int j, int which,
-                                                     int rest) -> bool {
+        function<bool(int, int, int, int)> dfs = [&](int i, int j, int which, int rest) -> bool {
             if (f[i][j][which][rest] != -1) {
                 return f[i][j][which][rest];
             }
@@ -18,13 +17,9 @@ public:
                     return f[i][j][which][rest] = (i == m && !rest);
                 } else if (isalpha(s2[j])) {
                     if (!rest && i != m && isalpha(s1[i])) {
-                        return f[i][j][which][rest] =
-                                   (s1[i] == s2[j] ? dfs(i + 1, j + 1, 0, 0)
-                                                   : false);
+                        return f[i][j][which][rest] = (s1[i] == s2[j] ? dfs(i + 1, j + 1, 0, 0) : false);
                     } else {
-                        return f[i][j][which][rest] =
-                                   (rest >= 1 ? dfs(i, j + 1, 0, rest - 1)
-                                              : dfs(i, j + 1, 1, 1));
+                        return f[i][j][which][rest] = (rest >= 1 ? dfs(i, j + 1, 0, rest - 1) : dfs(i, j + 1, 1, 1));
                     }
                 } else {
                     int x = 0, k = j;
@@ -43,13 +38,9 @@ public:
                     return f[i][j][which][rest] = (j == n && !rest);
                 } else if (isalpha(s1[i])) {
                     if (!rest && j != n && isalpha(s2[j])) {
-                        return f[i][j][which][rest] =
-                                   (s1[i] == s2[j] ? dfs(i + 1, j + 1, 0, 0)
-                                                   : false);
+                        return f[i][j][which][rest] = (s1[i] == s2[j] ? dfs(i + 1, j + 1, 0, 0) : false);
                     } else {
-                        return f[i][j][which][rest] =
-                                   (rest >= 1 ? dfs(i + 1, j, 1, rest - 1)
-                                              : dfs(i + 1, j, 0, 1));
+                        return f[i][j][which][rest] = (rest >= 1 ? dfs(i + 1, j, 1, rest - 1) : dfs(i + 1, j, 0, 1));
                     }
                 } else {
                     int x = 0, k = i;
