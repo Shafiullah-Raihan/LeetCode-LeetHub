@@ -257,6 +257,7 @@
 | [0486-predict-the-winner](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/0486-predict-the-winner/) | Medium |
 | [0504-base-7](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/0504-base-7) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0788-rotated-digits](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/0788-rotated-digits/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/0877-stone-game/) | Medium |
@@ -508,6 +509,7 @@
 | [0332-reconstruct-itinerary](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/0332-reconstruct-itinerary) |
 | [0399-evaluate-division](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/0399-evaluate-division) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0672-bulb-switcher-ii](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/0733-flood-fill) |
 | [1202-smallest-string-with-swaps](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -530,6 +532,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0399-evaluate-division](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/0399-evaluate-division) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0672-bulb-switcher-ii](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/0733-flood-fill) |
 | [1202-smallest-string-with-swaps](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -557,6 +560,7 @@
 | [0371-sum-of-two-integers](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0389-find-the-difference](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/0389-find-the-difference) |
 | [0476-number-complement](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/1009-complement-of-base-10-integer) |
 | [1386-cinema-seat-allocation](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/1386-cinema-seat-allocation) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Shafiullah-Raihan/LeetCode-LeetHub/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
